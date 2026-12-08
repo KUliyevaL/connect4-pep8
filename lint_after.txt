@@ -1,0 +1,9 @@
+connect4.py:3:80: E501 line too long (83 > 79 characters)
+connect4.py:68:80: E501 line too long (84 > 79 characters)
+connect4.py:98:80: E501 line too long (84 > 79 characters)
+connect4.py:152:80: E501 line too long (81 > 79 characters)
+connect4.py:156:80: E501 line too long (81 > 79 characters)
+connect4.py:164:80: E501 line too long (83 > 79 characters)
+connect4.py:190:80: E501 line too long (85 > 79 characters)
+connect4.py:349:80: E501 line too long (81 > 79 characters)
+connect4.py:381:11: W292 no newline at end of file
